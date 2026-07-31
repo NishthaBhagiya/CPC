@@ -1,0 +1,16 @@
+#include<stdio.h>
+void main()
+struct student
+{
+   int roll,bkg;
+   char name[50];
+};
+ void main()
+ {
+    struct student s1,s2;
+
+    
+    FILE *fp;
+    fp=fopen("write.txt","w");
+    fwrite
+ }
